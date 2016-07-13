@@ -3,7 +3,7 @@
 
 ## SYNOPSIS
 ```c
-krisplookup -[fhin] &lt; ipaddress | hostname &gt;
+krisplookup -[fhin] < ipaddress | hostname >
 ```
 
 ## DESCRIPTION

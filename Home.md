@@ -7,6 +7,7 @@ libkrisp APIs and Utilities
 * [[kr_open.3|API-kr_open]] - open libkrisp database
 * [[kr_range.3|API-kr_range]] - Get ranges of ip address about given Country or ISP.
 * [[kr_search.3|API-kr_search]] - Search information of krisp database about given ip address.
+* [[kr_search_ex.3|API-kr_search_ex]] - search user defined table name of krisp database.
 * [[krisp_version.3|API-krisp_version]] - return libkrisp version of string type.
 
 ## 2. Utilities

@@ -75,12 +75,29 @@ int main (void) {
     }
 
     isp.verbose = false;
-    // defined safecpy_256 in krispapi.h
-    safecpy_256 (isp.ip, addr);
-    if ( kr_search (&isp, db) ) {
-        printf ("ERROR: %s\n", isp.err);
-        kr_close (&db);
-        return 1;
+    db->table = "geocipy";
+
+    for ( r=0; r<2; r++ ) {
+       // defined safecpy_256 in krispapi.h
+       safecpy_256 (isp.ip, addr);
+       if ( kr_search_ex (&u_isp, db) ) {
+           printf ("ERROR: %s\n", u_isp.err);
+           initStruct_ex (&u_isp, true);
+           kr_close (&db);
+           return 1;
+       }
+
+       /*
+        * long2ip is include libipcalc.
+        * https://github.com/Joungkyun/libipcalc/wiki/API-long2ip
+        * long2ip is returned in a statically allocated buffer, which
+        * subsequent calls will overwrite. For thread safe, use long2ip_r.
+        */
+       printf ("%-15s %-15s %-20s", ip, isp.ip, u_isp.dummy[0]);
+       printf ("%-15s ", long2ip (u_isp.start));
+       printf ("%-15s %s", long2ip (u_isp.end), u_isp.dummy[1]);
+
+       initStruct_ex (&u_isp, true);
     }
 
     kr_close (&db);

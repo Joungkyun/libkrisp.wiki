@@ -108,6 +108,7 @@ int main (void) {
         }
     }
 
+    SAFEFREE (range.ranges);
     kr_close (&db);
 
     return 0;

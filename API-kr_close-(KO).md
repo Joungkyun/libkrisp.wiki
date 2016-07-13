@@ -1,5 +1,5 @@
 ## NAME
-***kr_close*** - libkrisp 의 database handle을 종료하고 memory를 해제한다.
+***kr_close*** - libkrisp 의 database handle을 종료하고 memory를 해제합니다.
 
 ## SYNOPSIS
 ```c
@@ -9,8 +9,8 @@ void kr_close (KR_API **db);
 
 ## DESCRIPTION
 ***kr_close*** API 는 libkrisp 를 링크하여 kr_open API에 의해 열려진 db handler 를
-종료하고, memory를 해제한다. ***[[kr_open|API-kr_open-(KO)]]*** API 로 열려진 ***KR_API*** structure는
-이 API를 이용하여 꼭 종료가 되어야 한다.
+종료하고, memory를 해제 합니다. ***[[kr_open|API-kr_open-(KO)]]*** API 로 열려진
+***KR_API*** structure는 이 API를 이용하여 꼭 종료가 되어야 합니다.
 
 ## EXAMPLE
 ```c
@@ -62,7 +62,7 @@ https://github.com/Joungkyun/libkrisp/issues
 ## COPYRIGHT
 Copyright (c) 2016 JoungKyun.Kim &lt;http://oops.org&gt;
 
-이 API는 LGPL 을 따르며, 사용시의 어떠한 문제에 대하여 보증하지 않
+이 API는 LGPL 을 따르며, 사용시의 어떠한 문제에 대하여 보증하지 않습니다.
 
 ## SEE ALSO
-[[kr_open(3)|API-kr_open]], [[kr_search(3)|API-kr_search]]
+[[kr_open(3)|API-kr_open-(KO)]], [[kr_search(3)|API-kr_search-(KO)]]

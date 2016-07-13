@@ -1,5 +1,5 @@
 ## 이름
-***kr_search_ex*** - libkrisp database의 사용자 table을 제어 한다.
+***kr_search_ex*** - libkrisp database의 사용자 table을 제어 합니다.
 
 ## 사용법
 ```c
@@ -22,9 +22,9 @@ int kr_search_ex (KRNET_API_EX *u_isp, KR_API *db);
 ## 설명
 ***[[kr_search(3)|API-kr_search-(KO)]]***  API 가 ***‘krisp’*** table만 다루는
 것에 반하여 ***kr_searhc_ex*** API는 이 외의 이름의 table을 다루기 위하여
-제공한다. 즉, krisp의 database에별 도의 table을 만들어 관리를 할 수 있다는 의미이다.
+제공 합니다. 즉, krisp의 database에 별도의 table을 만들어 관리를 할 수 있다는 의미 입니다.
 
-user define table을 생성할 경우에는 db scheme은 다음과 같다.
+user define table을 생성할 경우에는 db scheme은 다음과 같습니다.
 
 ```sql
 CREATE TABLE ‘user_table_name‘
@@ -37,15 +37,15 @@ CREATE TABLE ‘user_table_name‘
 );
 ```
 
-libkrisp의 모든 테이블은 모두 동일하게 위의 scheme을 가진다.
+libkrisp의 모든 테이블은 모두 동일하게 위의 scheme을 가집니다.
 
 ***kr_search_ex***  API 를  사용하기 위해서는 호출 전에 ***KR_API*** struct의 table
-member와 ***KRNET_API_EX*** struct의 ip member를 초기화 해 주어야 한다.
+member와 ***KRNET_API_EX*** struct의 ip member를 초기화 해 주어야 합니다.
 
 ***kr_search_ex*** API는 내부적으로 ***KRNET_API_EX***의 ***dummy***, ***dummydata*** member에
-메 모 리를할당한다. 그러므로 사용 후에 반드시 메모리를 해제해 주어야 한
-다.  이를 위해서 ***initStruct_ex*** API를 제공한다. loop에서 ***kr_searhc_ex***를
-사용할 경우, loop 마다 ***initStruct_ex***를 호출해 주어야 한다.
+메모리를 할당 합니다. 그러므로 사용 후에 반드시 메모리를 해제해 주어야 합니다. 이를 위해서
+***initStruct_ex*** API를 제공 합니다. loop에서 ***kr_searhc_ex***를 사용 할 경우, loop 마다
+***initStruct_ex***를 호출해 주어야 합니다.
 
 ```c
 strcpy (u_isp.ip, ipaddress);
@@ -57,7 +57,7 @@ initStruct_ex (&u_isp, true);
 
 ## 반환값
 성공 시에 ***0***을 반환하며, 실패 시에 ***1***을 반환 합니다. 검색 결과가
-없는 것은 성공으로간주를 합니다.
+없는 것은 성공으로 간주를 합니다.
 
 
 ## 예제

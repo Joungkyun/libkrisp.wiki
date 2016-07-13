@@ -1,6 +1,3 @@
-krisp_close
-===
-
 ## NAME
 ***kr_close*** - close libkrisp database and free memory
 

@@ -101,6 +101,7 @@ int main (void) {
     /*
      * long2ip is include libipcalc.
      * long2ip is returned in a statically allocated buffer, which
+     * https://github.com/Joungkyun/libipcalc/wiki/API-long2ip
      * subsequent calls will overwrite. For thread safe, use long2ip_r.
      */
     printf ("%-15s %-15s %-20s", ip, isp.ip, isp.icode);

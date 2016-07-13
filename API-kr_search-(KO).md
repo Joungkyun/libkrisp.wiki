@@ -1,5 +1,5 @@
 ## 이름
-kr_search - libkrisp database 에서 IP 에 대한 정보를 검색하여 반환 합니다.
+***kr_search*** - libkrisp database 에서 IP 에 대한 정보를 검색하여 반환 합니다.
 
 ## 사용법
 ```c

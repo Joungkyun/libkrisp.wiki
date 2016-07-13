@@ -111,4 +111,4 @@ Copyright (c) 2016 JoungKyun.Kim &lt;http://oops.org&gt;
 This api is follows ***LGPL 2.1***
 
 ## SEE ALSO
-[[kr_open(3)|API-kr_open]], [[kr_close(3)|API-kr_close]], [[kr_search_ex(3)|API-kr_search_ex]]
+[[kr_open(3)|API-kr_open]], [[kr_close(3)|API-kr_close]], [[kr_search(3)|API-kr_search]]

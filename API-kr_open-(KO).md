@@ -1,5 +1,5 @@
 ## 이름
-***kr_open*** - open libkrisp database
+***kr_open*** - libkrisp 의 database handle을 반환 합니다.
 
 ## 사용법
 ```c
@@ -45,13 +45,13 @@ bool kr_open_safe (KR_API ** db, char * path, char * err);
 ```
 
 ## 설명
-***kr_open*** api used to open database handle. ***kr_open*** api has three arguments.
-First argument is ***KR_API structure*** which is used database connection,
-second is ***sqlite*** database file path. Third argument has error messages when
-***kr_open*** api is failed.
+***kr_open*** API 는 libkrisp 를 링크하여 databse 파일을 열기 위해 사용합니다.
+***kr_open*** API의 argument 는 database 연결에 사용되는 ***KR_API*** structure 와
+database  파일의 경로를 지정을 합니다. 세번째 인자는 ***kr_open*** API가 실행에
+실패할 경우, 에러 메시지를 담게 됩니다.
 
-
-***KR_API structure*** is defined on krispcommon.h, and used as follows.
+***KR_API*** structure 는 krispcommon.h 에 정의가 되어 있으며, ***kr_open*** 을
+호출하기 전에 다음과 같이 정의 되어 있어야 합니다.
 
 ```c
 KR_API *db;
@@ -61,12 +61,12 @@ if ( kr_open (&db, NULL, err) == false ) {
 }
 ```
 
-If you call ***kr_open_safe*** api instead of ***kr_open***, thread lock is create
-on calling ***[[kr_search|API-kr_search]]*** api. For this issue, see also thread
-lock documents of libkrisp source code.
+***kr_open*** api 대신 ***kr_open_safe*** api를 호출하면 ***[[kr_search|API-kr_search-(KO)]]***
+api가 실행을 할 때 thread lock을 걸게 된다. 이와 관련해서는 libkrisp의 thread 문서를 참조
+하도록 합니다.
 
 ## RETURN VALUE
-On success, return ***true***, otherwise return ***false***.
+성공 시에 ***true***를 반환하며, 실패 시에 ***false***를 반환 합니다.
 
 ## 예제
 ```c

@@ -26,7 +26,7 @@ int kr_search (KRNET_API * isp, KR_API * db);
 Basically ***kr_search*** API searches on krisp table of database.
 
 If you want to other table name, you can use ***[[kr_search_ex|API-kr_sesarch_ex]]*** api.
-see also ‘man 3 kr_search_ex‘.
+see also ```‘man 3 kr_search_ex‘```.
 
 Before call the ***kr_search*** api, ip member of ***KRNET_API*** struct is must
 initialized.

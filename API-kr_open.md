@@ -1,6 +1,3 @@
-kr_open
-===
-
 ## NAME
 ***kr_open*** - open libkrisp database
 

@@ -11,8 +11,8 @@ void kr_close (KR_API **db);
 ```
 
 ## DESCRIPTION
-***kr_close*** api close db handle that opened by ***kr_open*** api and free memory.
-KR_API structure that opened by ***kr_open*** is must free by ***kr_close*** api.
+***kr_close*** api close db handle that opened by ***[[kr_open|API-kr_open]]*** api and free memory.
+***[[KR_API structure|API-kr_open]]*** that opened by ***[[kr_open|API-kr_open]]*** is must free by ***kr_close*** api.
 
 ## EXAMPLE
 ```c

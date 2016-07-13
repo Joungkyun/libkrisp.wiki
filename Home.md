@@ -3,12 +3,12 @@ libkrisp APIs and Utilities
 
 ## 1. APIs
 
-[[kr_close.3|API-kr_close]]
-[[kr_open.3|API-kr_open]]
-[[kr_range.3|API-kr_range]]
-[[kr_search.3|API-kr_search]]
+* [[kr_close.3|API-kr_close]] - close libkrisp database and free memory
+* [[kr_open.3|API-kr_open]] - open libkrisp database
+* [[kr_range.3|API-kr_range]] - Get ranges of ip address about given Country or ISP.
+* [[kr_search.3|API-kr_search]] - Search information of krisp database about given ip address.
 
 ## 2. Utilities
 
-[[krisplookup.1|CMD-krisplookup]]
-[[krispmkdb.1|CMD-krispmkdb]]
+* [[krisplookup.1|CMD-krisplookup]] - Obtain Country, ISP information of any IP address.
+* [[krispmkdb.1|CMD-krispmkdb]] - create database of libkrisp form krisp raw CSV data file.

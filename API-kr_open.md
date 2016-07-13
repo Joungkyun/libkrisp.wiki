@@ -48,9 +48,9 @@ bool kr_open_safe (KR_API ** db, char * path, char * err);
 ```
 
 ## DESCRIPTION
-***kr_open*** api used to open database handle. kr_open api has three arguments.
+***kr_open*** api used to open database handle. ***kr_open*** api has three arguments.
 First argument is ***KR_API structure*** which is used database connection,
-second is sqlite database file path. Third argument has error messages when
+second is ***sqlite*** database file path. Third argument has error messages when
 ***kr_open*** api is failed.
 
 
@@ -65,11 +65,11 @@ if ( kr_open (&db, NULL, err) == false ) {
 ```
 
 If you call ***kr_open_safe*** api instead of ***kr_open***, thread lock is create
-on calling ***kr_search*** api. For this issue, see also thread lock documents of
-libkrisp source code.
+on calling ***[[kr_search|API-kr_search]]*** api. For this issue, see also thread
+lock documents of libkrisp source code.
 
 ## RETURN VALUE
-On success, return true, otherwise return false.
+On success, return ***true***, otherwise return ***false***.
 
 ## EXAMPLE
 ```c

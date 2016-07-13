@@ -4,6 +4,7 @@ libkrisp APIs and Utilities
 ## 1. APIs
 
 * [[kr_close.3|API-kr_close]] - close libkrisp database and free memory
+* [[kr_close.3 (ko)|API-kr_close-(KO)]] - libkrisp 의 database handle을 종료하고 memory를 해제한다.
 * [[kr_open.3|API-kr_open]] - open libkrisp database
 * [[kr_range.3|API-kr_range]] - Get ranges of ip address about given Country or ISP.
 * [[kr_search.3|API-kr_search]] - Search information of krisp database about given ip address.

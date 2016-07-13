@@ -12,5 +12,5 @@ libkrisp APIs and Utilities
 
 ## 2. Utilities
 
-* [[krisplookup.1|CMD-krisplookup]] - Obtain Country, ISP information of any IP address.
-* [[krispmkdb.1|CMD-krispmkdb]] - create database of libkrisp form krisp raw CSV data file.
+* [[krisplookup.1|Command-krisplookup]] - Obtain Country, ISP information of any IP address.
+* [[krispmkdb.1|Command-krispmkdb]] - create database of libkrisp form krisp raw CSV data file.

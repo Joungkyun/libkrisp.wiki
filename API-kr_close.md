@@ -43,6 +43,7 @@ int main (void) {
 
     /*
      * long2ip is include libipcalc.
+     * https://github.com/Joungkyun/libipcalc/wiki/API-long2ip
      * long2ip is returned in a statically allocated buffer, which
      * subsequent calls will overwrite. For thread safe, use long2ip_r.
      */

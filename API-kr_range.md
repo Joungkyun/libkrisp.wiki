@@ -1,6 +1,3 @@
-kr_range
-====
-
 ## NAME
 ***kr_range*** - Get ranges of ip address about given Country or ISP.
 

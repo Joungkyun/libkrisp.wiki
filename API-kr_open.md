@@ -1,4 +1,4 @@
-kr_open API
+kr_open
 ===
 
 ## NAME

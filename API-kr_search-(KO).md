@@ -10,8 +10,8 @@ typedef struct netinfos {
     char      ip[256];   // given address
     char      icode[64]; // ISP code
     char      iname[64]; // ISP full name
-    char      ccode[4];  // NATION code
-    char      cname[64]; // NATION full name
+    char      ccode[4];  // Country code
+    char      cname[64]; // Country full name
     ulong     netmask;   // network mask of range
     ulong     start;     // start of range
     ulong     end;       // end of range
